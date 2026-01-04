@@ -1,0 +1,169 @@
+:root {
+    --bg: #ffffff;
+    --text: #111827;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --panel: #f9fafb;
+  }
+  
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans KR", Arial, sans-serif;
+    color: var(--text);
+    background: #f3f4f6;
+  }
+  
+  .app {
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .card {
+    width: min(980px, 100%);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0,0,0,0.06);
+    overflow: hidden;
+  }
+  
+  .header {
+    padding: 16px 18px;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .title {
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  
+  .sub {
+    color: var(--muted);
+    font-size: 13px;
+  }
+  
+  .gridWrap {
+    display: grid;
+    grid-template-columns: 72px 1fr;
+    min-height: 720px;
+  }
+  
+  .axisCol {
+    border-right: 1px solid var(--line);
+    background: #fff;
+  }
+  
+  .columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .col {
+    position: relative;
+    background: #fff;
+  }
+  
+  .col + .col {
+    border-left: 1px solid var(--line);
+  }
+  
+  .colHeader {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: rgba(249, 250, 251, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+    padding: 10px 12px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  
+  .colHeader b {
+    font-size: 13px;
+  }
+  
+  .colHeader span {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  
+  .timelineBody {
+    position: relative;
+  }
+  
+  .hourRow {
+    border-top: 1px solid var(--line);
+  }
+  
+  .halfRow {
+    border-top: 1px dashed rgba(229, 231, 235, 0.9);
+  }
+  
+  .axisLabel {
+    position: absolute;
+    left: 0;
+    width: 72px;
+    padding-right: 10px;
+    text-align: right;
+    color: var(--muted);
+    font-size: 12px;
+    transform: translateY(-50%); /* 중앙 정렬 */
+  }
+  
+  .eventBlock {
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    border-radius: 10px;
+    padding: 10px 10px;
+    border: 1px solid rgba(0,0,0,0.06);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    overflow: hidden;
+  }
+  
+  .eventTitle {
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+  
+  .eventNote {
+    margin-top: 6px;
+    color: rgba(17, 24, 39, 0.72);
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  
+  .eventTime {
+    margin-top: 8px;
+    font-size: 11px;
+    color: rgba(17, 24, 39, 0.55);
+  }
+  
+  .legend {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  
+  .pill {
+    font-size: 11px;
+    color: var(--muted);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    padding: 4px 8px;
+    border-radius: 999px;
+  }
+  
